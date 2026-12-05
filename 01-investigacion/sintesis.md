@@ -32,9 +32,7 @@
 * **Intercambio seguro de datos nominales**: Al articular con organismos externos (como municipios o centros de salud), la escuela debe suscribir **convenios y acuerdos formales de confidencialidad**, limitando el acceso a los datos personales estrictamente a las tareas de búsqueda activa y revinculación educativa.
 * **Reconocimiento de la diversidad familiar**: Utilizar un lenguaje amplio dirigiéndose a "familias" o "adultos referentes", formalizando los compromisos mediante la **suscripción fehaciente de Actas Compromiso** sobre las pautas institucionales de seguimiento.
 
----
 
-📋 Si lo necesitas, puedo redactar una propuesta de **Acta Compromiso** o un **Protocolo de Entrevista Institucional** listo para implementar en reuniones con familias ante situaciones de inasistencia reiterada.
 ## Hallazgos clave
 Marcá cada uno con **[VERIFICADO]** si lo contrastaste con la fuente original o **[REVISAR]** si no pudiste verificarlo.
 
